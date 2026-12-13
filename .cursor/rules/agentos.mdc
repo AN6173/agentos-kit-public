@@ -1,0 +1,8 @@
+---
+description: Apply AgentOS collaboration, autonomy, security, diagnosis, and verification rules to this repository.
+alwaysApply: true
+---
+
+# AgentOS Cursor Rule
+
+Follow the repository root `AGENTS.md` as the canonical working policy. Before acting, inspect the repository and the applicable instructions. For complex diagnosis, security-sensitive changes, or other specialized workflows, read the relevant `CORE/*.md` file. Use available tools proactively within granted permissions. Do not assume a tool, file, or permission is available until verified. Ask before destructive, external, paid, credential, third-party-system, or production-impacting actions.

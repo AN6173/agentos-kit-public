@@ -1,0 +1,22 @@
+# Learning Proposal
+
+- Date:
+- Related task:
+- Recurrence count:
+- Observed failure:
+- Evidence:
+- Previous assumption / behavior:
+- Corrected understanding:
+- Proposed prevention:
+  - [ ] Checklist
+  - [ ] Test
+  - [ ] Script
+  - [ ] Hook
+  - [ ] CI rule
+  - [ ] Skill
+  - [ ] Documentation
+- Scope of effect:
+- Risks / false positives:
+- Rollback:
+- Requires user approval: Yes / No
+- Review status: Proposed / Accepted / Rejected / Implemented
